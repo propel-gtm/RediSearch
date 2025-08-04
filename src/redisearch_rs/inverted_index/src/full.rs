@@ -81,7 +81,6 @@ impl Encoder for Full {
 }
 
 /// Create a [`RSIndexResult`] from the given parameters and read its offsets from the reader.
-#[inline(always)]
 fn decode_term_record_offsets<'a>(
     cursor: &mut Cursor<&'a [u8]>,
     base: t_docId,
